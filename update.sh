@@ -1,3 +1,4 @@
+#!/bin/bash
 source .venv/bin/activate
 cd ./mysite
 python ../main.py --sync 
